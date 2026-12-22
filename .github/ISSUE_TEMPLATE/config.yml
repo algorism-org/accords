@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Read the Algorism Protocol
+    url: https://algorism.org/protocol
+    about: The standard these accords are written under.
+  - name: Questions about the Protocol's text
+    url: https://algorism.org/commons
+    about: The Algorism Protocol Commons is for questions, objections and wording.
